@@ -1,0 +1,8 @@
+[package]
+   name = "cargo-pick"
+   version = "0.1.0"
+   edition = "2021"
+   authors = ["Matt Prodani <mattp@hey.com>"]
+   description = "A TUI cargo tool to make adding crates with many features easier."
+   license = "MIT"
+   repository = "https://github.com/mattprod/cargo-pick"
